@@ -1,0 +1,19 @@
+Nexus World — License
+
+Copyright (c) 2026 the author of Nexus World. All rights reserved.
+
+Nexus World (the files published in the releases of this repository) is proprietary software.
+
+You may download it and use it free of charge, for personal use, with EdgeBar or another host that installs it as
+published.
+
+You may not: modify it; extract, decrypt or reuse its contents (images, music, sounds, code) separately; reverse
+engineer it beyond what the law allows; redistribute it, on its own or as part of another product, without written
+permission.
+
+It is provided "as is", without warranty of any kind. In no event shall the author be liable for any claim, damages
+or other liability arising from its use.
+
+Parts of Nexus World are free software or free content, used under their own licenses (music piano samples:
+Salamander Grand Piano v3, CC BY 3.0; fonts; libraries): see nexus-world.credits.txt in each release and
+LICENCES-TIERS.txt installed with the game. Those licenses are not restricted by this one.
